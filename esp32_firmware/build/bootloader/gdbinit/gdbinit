@@ -1,0 +1,2 @@
+source D:/my first project/esp32_firmware/build/bootloader/gdbinit/symbols
+source D:/my first project/esp32_firmware/build/bootloader/gdbinit/connect

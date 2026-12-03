@@ -1,0 +1,5 @@
+element/
+.vscode/
+/esp32_firmware/build/
+/kicad/Iot_project/.history/
+*.kicad_prl
