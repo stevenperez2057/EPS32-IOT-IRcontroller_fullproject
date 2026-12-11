@@ -1,0 +1,9 @@
+git filter-branch -f --env-filter '
+NEW_NAME="stevenperez2057"
+NEW_EMAIL="stevenperez2057@gmail.com"
+
+export GIT_AUTHOR_NAME="$NEW_NAME"
+export GIT_AUTHOR_EMAIL="$NEW_EMAIL"
+export GIT_COMMITTER_NAME="$NEW_NAME"
+export GIT_COMMITTER_EMAIL="$NEW_EMAIL"
+' -- --all
